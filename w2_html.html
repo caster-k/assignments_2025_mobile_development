@@ -9,19 +9,22 @@
     <h1>JavaScript Assignment Week 2</h1>
 
     <form> 
-
+        <!-- Enter name -->
         <label for="name"><strong>Name</strong></label>
         <input type="text" id="name" placeholder="Enter your full name" required>
         <br><br>
 
+        <!-- enter age -->
         <label for="age"><strong>Age</strong></label>
         <input type="number" id="age" placeholder="Enter your age" required>
         <br><br>
 
+        <!-- enter height in cm -->
         <label for="height"><strong>Height</strong></label>
         <input type="number" id = "height" placeholder="Enter your height in CM" required>
         <br><br>
 
+        <!-- enter weight in kg -->
         <label for="weight"><strong>Weight</strong></label>
         <input type="number" id = "weight" placeholder="Enter your weight in KG" required>
         <br>
@@ -37,10 +40,10 @@
     <script>
         function CalcBMI() {
           // Variables
-          let name = document.getElementById("name").value; // Your full name
-          let height = document.getElementById("height").value; // in cm
-          let age = document.getElementById("age").value; // in years
-          let weight = document.getElementById("weight").value; // in kg
+          let name = document.getElementById("name").value; 
+          let height = document.getElementById("height").value; 
+          let age = document.getElementById("age").value; 
+          let weight = document.getElementById("weight").value;
 
           // Operators
           let bmi = weight / (height*height / 10000);
@@ -58,7 +61,6 @@
           }
 
           // return results
-
           return (
               "Name: " + name + "<br>" +
               "Age: " + age + "<br>" +
