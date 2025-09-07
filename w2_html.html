@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Assignment Week 2</title>
+  </head>
+  <body>
+    <h1>JavaScript Assignment Week 2</h1>
+    <p id="demo"></p>
+    <button type="button" onclick="document.getElementById('demo').innerHTML 
+      = displayInfo();"> Display Info
+    </button>
+
+    <script>
+      // Variables
+      let name = "Saksham Joshi"; // Your full name
+      let height = 170; // in cm
+      let age = 21; // in years
+      let weight = 48; // in kg
+
+      // Operators
+      let bmi = weight / ((height / 100) * (height / 100));
+
+      // Control statement (if-else)
+      let bmiMessage;
+      if (bmi < 18.5) {
+        bmiMessage = "Underweight";
+      } else if (bmi < 25) {
+        bmiMessage = "Normal weight";
+      } else {
+        bmiMessage = "Overweight";
+      }
+
+      // Display results
+      function displayInfo() {
+        return (
+          "Name: " + name + "<br>" +
+          "Age: " + age + "<br>" +
+          "BMI: " + bmi +
+          " (" + bmiMessage + ")" + "<br>" );
+      }
+    </script>
+  </body>
+</html>
