@@ -12,18 +12,18 @@
 
         <label for="name"><strong>Name</strong></label>
         <input type="text" id="name" placeholder="Enter your full name" required>
-        <br>
+        <br><br>
 
         <label for="age"><strong>Age</strong></label>
         <input type="number" id="age" placeholder="Enter your age" required>
-        <br>
+        <br><br>
 
         <label for="height"><strong>Height</strong></label>
-        <input type="number" id = "height" placeholder="Enter your height in CM">
-        <br>
+        <input type="number" id = "height" placeholder="Enter your height in CM" required>
+        <br><br>
 
         <label for="weight"><strong>Weight</strong></label>
-        <input type="number" id = "weight" placeholder="Enter your weight in KG">
+        <input type="number" id = "weight" placeholder="Enter your weight in KG" required>
         <br>
 
     </form>
@@ -49,20 +49,22 @@
           let bmiMessage;
           if (bmi < 18.5) {
             bmiMessage = "Underweight";
-          } else if (bmi < 25) {
+          } 
+          else if (bmi < 25) {
             bmiMessage = "Normal weight";
-          } else {
+          } 
+          else {
             bmiMessage = "Overweight";
           }
 
-          // Display results
+          // return results
 
-        return (
+          return (
               "Name: " + name + "<br>" +
               "Age: " + age + "<br>" +
               "BMI: " + bmi +
               " (" + bmiMessage + ")" + "<br>" );
-          }
+        }
     </script>
   </body>
 </html>
