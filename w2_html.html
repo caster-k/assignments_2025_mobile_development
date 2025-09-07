@@ -7,39 +7,62 @@
   </head>
   <body>
     <h1>JavaScript Assignment Week 2</h1>
-    <p id="demo"></p>
-    <button type="button" onclick="document.getElementById('demo').innerHTML 
-      = displayInfo();"> Display Info
+
+    <form> 
+
+        <label for="name"><strong>Name</strong></label>
+        <input type="text" id="name" placeholder="Enter your full name" required>
+        <br>
+
+        <label for="age"><strong>Age</strong></label>
+        <input type="number" id="age" placeholder="Enter your age" required>
+        <br>
+
+        <label for="height"><strong>Height</strong></label>
+        <input type="number" id = "height" placeholder="Enter your height in CM">
+        <br>
+
+        <label for="weight"><strong>Weight</strong></label>
+        <input type="number" id = "weight" placeholder="Enter your weight in KG">
+        <br>
+
+    </form>
+
+    <p id="bmi"></p>
+    <button type="button" onclick="document.getElementById('bmi').innerHTML 
+      = CalcBMI();"> Calculate BMI
     </button>
+    
 
     <script>
-      // Variables
-      let name = "Saksham Joshi"; // Your full name
-      let height = 170; // in cm
-      let age = 21; // in years
-      let weight = 48; // in kg
+        function CalcBMI() {
+          // Variables
+          let name = document.getElementById("name").value; // Your full name
+          let height = document.getElementById("height").value; // in cm
+          let age = document.getElementById("age").value; // in years
+          let weight = document.getElementById("weight").value; // in kg
 
-      // Operators
-      let bmi = weight / ((height / 100) * (height / 100));
+          // Operators
+          let bmi = weight / (height*height / 10000);
 
-      // Control statement (if-else)
-      let bmiMessage;
-      if (bmi < 18.5) {
-        bmiMessage = "Underweight";
-      } else if (bmi < 25) {
-        bmiMessage = "Normal weight";
-      } else {
-        bmiMessage = "Overweight";
-      }
+          // Control statement (if-else)
+          let bmiMessage;
+          if (bmi < 18.5) {
+            bmiMessage = "Underweight";
+          } else if (bmi < 25) {
+            bmiMessage = "Normal weight";
+          } else {
+            bmiMessage = "Overweight";
+          }
 
-      // Display results
-      function displayInfo() {
+          // Display results
+
         return (
-          "Name: " + name + "<br>" +
-          "Age: " + age + "<br>" +
-          "BMI: " + bmi +
-          " (" + bmiMessage + ")" + "<br>" );
-      }
+              "Name: " + name + "<br>" +
+              "Age: " + age + "<br>" +
+              "BMI: " + bmi +
+              " (" + bmiMessage + ")" + "<br>" );
+          }
     </script>
   </body>
 </html>
